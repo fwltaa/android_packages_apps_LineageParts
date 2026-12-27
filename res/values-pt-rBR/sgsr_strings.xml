@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="sgsr_title">Super Resolução em jogos</string>
+    <string name="sgsr_summary">Ampliação mais nítida com Snapdragon GSR</string>
+    <string name="sgsr_enable_title">Usar Super Resolução</string>
+    <string name="sgsr_enable_summary">Realça conteúdo que está sendo ampliado. Usa mais a GPU</string>
+    <string name="sgsr_games_title">Resolução dos jogos</string>
+    <string name="sgsr_games_summary">Reabra o jogo para aplicar</string>
+    <string name="sgsr_no_games">Nenhum jogo instalado</string>
+    <string-array name="sgsr_scale_entries">
+        <item>Nativa</item>
+        <item>90%</item>
+        <item>80%</item>
+        <item>70%</item>
+        <item>60%</item>
+        <item>50%</item>
+    </string-array>
+</resources>

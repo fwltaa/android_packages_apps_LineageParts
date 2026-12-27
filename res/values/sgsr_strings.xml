@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="sgsr_title">Game Super Resolution</string>
+    <string name="sgsr_summary">Sharper upscaling with Snapdragon GSR</string>
+    <string name="sgsr_enable_title">Use Game Super Resolution</string>
+    <string name="sgsr_enable_summary">Sharpen content that is being upscaled. Uses more GPU power</string>
+    <string name="sgsr_games_title">Game resolution</string>
+    <string name="sgsr_games_summary">Reopen the game to apply</string>
+    <string name="sgsr_no_games">No games installed</string>
+    <string-array name="sgsr_scale_entries">
+        <item>Native</item>
+        <item>90%</item>
+        <item>80%</item>
+        <item>70%</item>
+        <item>60%</item>
+        <item>50%</item>
+    </string-array>
+</resources>

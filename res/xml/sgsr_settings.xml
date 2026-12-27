@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <SwitchPreferenceCompat
+        android:key="sgsr_enabled"
+        android:persistent="false"
+        android:summary="@string/sgsr_enable_summary"
+        android:title="@string/sgsr_enable_title" />
+
+    <PreferenceCategory
+        android:key="sgsr_games"
+        android:summary="@string/sgsr_games_summary"
+        android:title="@string/sgsr_games_title" />
+
+</PreferenceScreen>
